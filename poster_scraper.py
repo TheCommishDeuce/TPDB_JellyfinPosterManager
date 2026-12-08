@@ -1684,6 +1684,7 @@ def get_jellyfin_items(item_type=None, sort_by='name', libraries=None):
                 library_items_url = (
                     f"{Config.JELLYFIN_URL}/Items"
                     f"?ParentId={library['id']}"
+                    f"&CollapseBoxSetItems=false"
                     f"&IncludeItemTypes={library_types}&Recursive=true"
                     f"&Fields=Id,Name,ProductionYear,Path,ImageTags,ProviderIds,DateCreated,Type,ParentId,ChildCount"
                     f"&SortBy=SortName&SortOrder=Ascending"
